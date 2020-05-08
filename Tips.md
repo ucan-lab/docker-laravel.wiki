@@ -14,7 +14,7 @@ $ make db
 $ make migrate
 ```
 
-### Running Testings
+### Run Testings
 
 ```
 $ make test
