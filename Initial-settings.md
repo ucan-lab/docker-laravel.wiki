@@ -59,3 +59,31 @@
 $ yarn add vue-template-compiler --dev --production=false
 $ yarn run dev
 ```
+
+## Makefile
+
+```
+logs:
+	less +F storage/logs/laravel.log
+fresh:
+	php artisan migrate:fresh
+seed:
+	php artisan db:seed
+tinker:
+	php artisan tinker
+dump:
+	php artisan dump-server
+test:
+	php artisan test
+cache:
+	composer dump-autoload -o
+	php artisan optimize
+cache-clear:
+	php artisan debugbar:clear
+	php artisan optimize:clear
+ide-helper:
+	php artisan clear-compiled
+	php artisan ide-helper:generate
+	php artisan ide-helper:meta
+	php artisan ide-helper:models --nowrite
+```
