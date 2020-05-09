@@ -6,7 +6,7 @@ Build a new Laravel project.
 $ git clone git@github.com:ucan-lab/docker-laravel.git
 $ cd docker-laravel
 $ make create-project
-$ make install-development-packages
+$ make install-recommend-packages
 ```
 
 http://127.0.0.1
