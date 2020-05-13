@@ -21,3 +21,18 @@ ENV QUEUE_DRIVER=redis
 RUN git clone -b https://github.com/phpredis/phpredis.git /usr/src/php/ext/redis
 RUN docker-php-ext-install redis
 ```
+
+## Redis for Laravel
+
+```
+$ make tinker
+use Illuminate\Support\Facades\Redis;
+Redis::set('name', 'hoge');
+Redis::get('name');
+```
+
+## Redis cli
+
+```
+$ docker-compose exec redis redis-cli
+```
