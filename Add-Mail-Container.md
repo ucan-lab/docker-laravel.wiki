@@ -15,7 +15,7 @@ ENV MAIL_HOST=mail
 ENV MAIL_PORT=1025
 ```
 
-### Send Test Mail
+## Send Test Mail
 
 ```
 $ make tinker
