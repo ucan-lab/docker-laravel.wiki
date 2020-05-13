@@ -13,10 +13,10 @@ services:
 ## infrastructure/docker/php/Dockerfile
 
 ```Dockerfile
-ENV REDIS_HOST=redis \
-  CACHE_DRIVER=redis \
-  SESSION_DRIVER=redis \
-  QUEUE_DRIVER=redis
+ENV REDIS_HOST=redis
+ENV CACHE_DRIVER=redis
+ENV SESSION_DRIVER=redis
+ENV QUEUE_DRIVER=redis
 
 RUN git clone -b https://github.com/phpredis/phpredis.git /usr/src/php/ext/redis
 RUN docker-php-ext-install redis
