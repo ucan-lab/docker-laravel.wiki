@@ -32,17 +32,3 @@ $ make mysql
 $ make yarn
 ```
 
-### Redis for Laravel
-
-```
-$ make tinker
-use Illuminate\Support\Facades\Redis;
-Redis::set('name', 'hoge');
-Redis::get('name');
-```
-
-### Redis cli
-
-```
-$ docker-compose exec redis redis-cli
-```
