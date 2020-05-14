@@ -1,1 +1,1 @@
-![画像の説明](https://github.com/ucan-lab/docker-laravel/wiki/screenshot/db-phpstorm.png)
+![画像の説明](https://github.com/ucan-lab/docker-laravel/blob/master/screenshot/db-phpstorm.png)
