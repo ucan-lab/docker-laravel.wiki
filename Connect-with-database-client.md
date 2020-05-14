@@ -1,1 +1,1 @@
-![](/screenshot/db-phpstorm.png)
+![](/ucan-lab/docker-laravel/screenshot/db-phpstorm.png)
