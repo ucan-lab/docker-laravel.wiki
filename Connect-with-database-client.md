@@ -1,1 +1,1 @@
-![](../screenshot/db-phpstorm.png)
+![](screenshot/db-phpstorm.png)
