@@ -23,7 +23,7 @@ $ make test
 ### MySQL connection
 
 ```
-$ make mysql
+$ make sql
 ```
 
 ### Node(yarn)
