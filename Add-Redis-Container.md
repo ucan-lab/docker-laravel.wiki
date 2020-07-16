@@ -35,4 +35,12 @@ Redis::get('name');
 
 ```
 $ docker-compose exec redis redis-cli
+
+> flushall
+OK
+
+> set name "hoge"
+OK
+> get name
+"hoge"
 ```
