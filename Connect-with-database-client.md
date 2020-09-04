@@ -17,14 +17,12 @@ https://github.com/ucan-lab/docker-laravel/blob/master/infrastructure/docker/mys
 ## CLI
 
 ```
-$ cd infrastructure
 $ make mysql
 ```
 
 or
 
 ```
-$ cd infrastructure
 $ docker-compose exec db bash
 $ mysql -u $MYSQL_USER -p$MYSQL_PASSWORD $MYSQL_DATABASE
 ```
