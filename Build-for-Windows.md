@@ -4,7 +4,7 @@ Build a new Laravel project.
 
 ```
 $ git clone git@github.com:ucan-lab/docker-laravel.git
-$ cd docker-laravel/infrastructure
+$ cd docker-laravel
 $ make create-project
 $ make install-recommend-packages
 ```
@@ -17,7 +17,7 @@ It is assumed that Laravel is already installed.
 
 ```
 $ git clone git@github.com:ucan-lab/docker-laravel.git
-$ cd docker-laravel/infrastructure
+$ cd docker-laravel
 $ make init
 ```
 
