@@ -25,10 +25,3 @@ $ make test
 ```
 $ make sql
 ```
-
-### Node(yarn)
-
-```
-$ make yarn
-```
-
