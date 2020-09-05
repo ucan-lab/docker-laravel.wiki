@@ -1,3 +1,7 @@
+## PHP CS Fixer (PHP Coding Standards Fixer)
+
+https://github.com/FriendsOfPHP/PHP-CS-Fixer
+
 ## Edit docker-compose.yml
 
 ```yml:docker-compose.yml
