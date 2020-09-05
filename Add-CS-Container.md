@@ -14,7 +14,7 @@ services:
 
 ## Run php-cs-fixer
 
-```shell-session
+```bash
 # dry run php-cs-fixer
 $ docker-compose run cs fix --dry-run -v --diff --diff-format udiff .
 
@@ -33,7 +33,7 @@ fix-cs:
 
 ## Run make cs command
 
-```shell-session
+```bash
 $ make dry-cs
 $ make fix-cs
 ```
