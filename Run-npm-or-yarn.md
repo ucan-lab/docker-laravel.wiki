@@ -25,3 +25,7 @@ or
 $ make yarn
 $ make yarn-dev
 ```
+
+## Supplement
+
+Node.js in the container is very slow so you should use local ones...
