@@ -18,3 +18,4 @@ Welcome to the docker-laravel wiki!
   - [Add Mail Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Mail-Container)
   - [Add Redis Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Redis-Container)
   - [Add CS Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-CS-Container)
+  - [Add phpMyAdmin Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-phpMyAdmin-Container)
