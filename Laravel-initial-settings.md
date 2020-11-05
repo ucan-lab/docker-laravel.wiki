@@ -18,6 +18,7 @@ $app->useStoragePath(env('APP_STORAGE', base_path() . '/storage'));
 
 ```
 # Edit
+LOG_CHANNEL=stderr
 SESSION_DRIVER=cookie
 
 # Add
