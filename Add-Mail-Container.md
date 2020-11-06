@@ -22,4 +22,4 @@ $ make tinker
 Mail::raw('test mail',function($message){$message->to('test@example.com')->subject('test');});
 ```
 
-http://127.0.0.1:8025
+http://localhost:8025
