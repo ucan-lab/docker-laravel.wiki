@@ -9,7 +9,7 @@ $ make create-project
 $ make install-recommend-packages
 ```
 
-http://127.0.0.1
+http://localhost
 
 ## B. Clone and Install
 
@@ -21,4 +21,4 @@ $ cd docker-laravel
 $ make init
 ```
 
-http://127.0.0.1
+http://localhost
