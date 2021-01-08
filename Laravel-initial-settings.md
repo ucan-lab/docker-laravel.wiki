@@ -1,6 +1,8 @@
 ## Edit to bootstrap/app.php
 
 ```php
+// Add after $app instance creation
+
 /*
 |--------------------------------------------------------------------------
 | Set Storage Path
@@ -27,7 +29,7 @@ APP_PACKAGES_CACHE=/tmp/packages.php
 APP_CONFIG_CACHE=/tmp/config.php
 APP_ROUTES_CACHE=/tmp/routes.php
 APP_EVENTS_CACHE=/tmp/events.php
-APP_STORAGE: /tmp
+APP_STORAGE=/tmp
 VIEW_COMPILED_PATH=/tmp
 ```
 
