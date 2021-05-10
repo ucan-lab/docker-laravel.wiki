@@ -5,7 +5,10 @@ services:
   mail:
     image: mailhog/mailhog
     ports:
-      - 8025:8025
+      - target: 8025
+        published: 8025
+        protocol: tcp
+        mode: host
 ```
 
 ## Laravel's .env
