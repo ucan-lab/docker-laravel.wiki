@@ -37,6 +37,7 @@ SESSION_DRIVER=redis
 ```
 
 Since Laravel5.7, it has changed from `QUEUE_DRIVER` to `QUEUE_CONNECTION`.
+https://github.com/laravel/laravel/releases/tag/v5.7.0
 
 ## Redis for Laravel
 
