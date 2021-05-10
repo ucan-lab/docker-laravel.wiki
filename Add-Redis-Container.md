@@ -1,5 +1,7 @@
 ## infrastructure/docker-compose.yml
 
+https://hub.docker.com/_/redis
+
 ```yml
 volumes:
   redis-store:
@@ -17,6 +19,8 @@ services:
 ```
 
 ## infrastructure/docker/php/Dockerfile
+
+https://github.com/phpredis/phpredis.git
 
 ```Dockerfile
 RUN git clone https://github.com/phpredis/phpredis.git /usr/src/php/ext/redis
