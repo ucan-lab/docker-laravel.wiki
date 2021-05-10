@@ -2,7 +2,7 @@
 
 ```yml
 services:
-  mail:
+  mailhog:
     image: mailhog/mailhog
     ports:
       - target: 8025
@@ -16,7 +16,7 @@ services:
 `backend/.env`
 
 ```
-MAIL_HOST=mail
+MAIL_HOST=mailhog
 MAIL_PORT=1025
 ```
 
