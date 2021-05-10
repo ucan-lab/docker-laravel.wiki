@@ -32,8 +32,8 @@ RUN docker-php-ext-install redis
 ```
 REDIS_HOST=redis
 CACHE_DRIVER=redis
+QUEUE_CONNECTION=redis
 SESSION_DRIVER=redis
-QUEUE_DRIVER=redis
 ```
 
 ## Redis for Laravel
