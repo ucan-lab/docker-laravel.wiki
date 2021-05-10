@@ -18,7 +18,7 @@ services:
           nocopy: true
 ```
 
-## infrastructure/docker/php/Dockerfile
+## infra/docker/php/Dockerfile
 
 https://github.com/phpredis/phpredis.git
 
