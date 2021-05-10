@@ -16,7 +16,7 @@ Welcome to the docker-laravel wiki!
 - [Connect with database client](https://github.com/ucan-lab/docker-laravel/wiki/Connect-with-database-client)
 - [Accelerate Composer Install and Node(npm, yarn) Install](https://github.com/ucan-lab/docker-laravel/wiki/Accelerate-Composer-Install-and-Node(npm,-yarn)-Install)
 - Add Container
-  - [Add Mail Container(MailHog)](https://github.com/ucan-lab/docker-laravel/wiki/Add-Mail-Container(MailHog))
+  - [Add MailHog Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-MailHog-Container)
   - [Add Redis Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Redis-Container)
   - [Add CS Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-CS-Container)
   - [Add phpMyAdmin Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-phpMyAdmin-Container)
