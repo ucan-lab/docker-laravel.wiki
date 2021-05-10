@@ -17,6 +17,8 @@ MAIL_HOST=mail
 MAIL_PORT=1025
 ```
 
+This is the default value since Laravel v8.5.16.
+
 ## Send Test Mail
 
 ```
