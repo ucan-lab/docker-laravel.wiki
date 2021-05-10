@@ -20,7 +20,8 @@ MAIL_HOST=mailhog
 MAIL_PORT=1025
 ```
 
-This is the default value since Laravel v8.5.16.
+This is the default value since Laravel v8.5.0.
+https://github.com/laravel/laravel/releases/tag/v8.5.0
 
 ## Send Test Mail
 
