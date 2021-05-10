@@ -8,11 +8,13 @@ services:
       - 8025:8025
 ```
 
-## infrastructure/docker/php/Dockerfile
+## Laravel's .env
 
-```Dockerfile
-ENV MAIL_HOST=mail
-ENV MAIL_PORT=1025
+`backend/.env`
+
+```
+MAIL_HOST=mail
+MAIL_PORT=1025
 ```
 
 ## Send Test Mail
