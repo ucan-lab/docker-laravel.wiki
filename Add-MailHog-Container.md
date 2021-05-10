@@ -1,4 +1,4 @@
-## infrastructure/docker-compose.yml
+## docker-compose.yml
 
 ```yml
 services:
