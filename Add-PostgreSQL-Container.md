@@ -11,7 +11,9 @@ https://www.postgresql.org
 ```
 
 - Add `libpq-dev` to `apt-get -y install`
+  - https://packages.debian.org/ja/sid/libpq-dev
 - Add `pdo_pgsql` to `docker-php-ext-install`
+  - https://www.php.net/manual/en/ref.pdo-pgsql.php
 
 ## Build app service & restart
 
