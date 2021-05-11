@@ -9,6 +9,14 @@
 - Add `libpq-dev` to `apt-get -y install`
 - Add `pdo_pgsql` to `docker-php-ext-install`
 
+## Build app service & restart
+
+```
+$ docker compose build app
+$ docker compose down -v
+$ docker compose up -d
+```
+
 ## docker-compose.yml
 
 ```
