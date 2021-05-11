@@ -1,3 +1,14 @@
+## infra/docker/php/Dockerfile
+
+```
+  apt-get -y install ... libpq-dev && \
+  ...
+  docker-php-ext-install ... pdo_pgsql && \
+```
+
+- Add `libpq-dev` to `apt-get -y install`
+- Add `pdo_pgsql` to `docker-php-ext-install`
+
 ## docker-compose.yml
 
 ```
