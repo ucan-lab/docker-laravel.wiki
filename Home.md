@@ -18,6 +18,5 @@ Welcome to the docker-laravel wiki!
 - Add Container
   - [Add MailHog Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-MailHog-Container)
   - [Add Redis Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Redis-Container)
-  - [Add CS Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-CS-Container)
   - [Add phpMyAdmin Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-phpMyAdmin-Container)
   - [Add PostgreSQL Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-PostgreSQL-Container)
