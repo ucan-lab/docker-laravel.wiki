@@ -20,3 +20,4 @@ Welcome to the docker-laravel wiki!
   - [Add phpMyAdmin Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-phpMyAdmin-Container)
   - [Add PostgreSQL Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-PostgreSQL-Container)
   - [Add MinIO Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-MinIO-Container)
+- [Add PHP Coding Standards Fixer](https://github.com/ucan-lab/docker-laravel/wiki/Add-PHP-Coding-Standards-Fixer)
