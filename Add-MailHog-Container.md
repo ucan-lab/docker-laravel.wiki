@@ -18,6 +18,8 @@ services:
 ```
 MAIL_HOST=mailhog
 MAIL_PORT=1025
+
+MAIL_FROM_ADDRESS=info@example.com
 ```
 
 This is the default value since Laravel v8.5.0.
