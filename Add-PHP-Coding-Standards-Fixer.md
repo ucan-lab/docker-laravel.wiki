@@ -85,7 +85,7 @@ $ ./vendor/bin/php-cs-fixer fix -v --diff
 
 ```shell
 $ mkdir -p .github/workflows
-$ touch .github/workflows/pull-request-php-cs-fixer.yml
+$ touch .github/workflows/integration-php-cs-fixer.yml
 ```
 
 ```yml
