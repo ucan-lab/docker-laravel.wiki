@@ -1,6 +1,6 @@
 ## Connect information
 
-https://github.com/ucan-lab/docker-laravel/blob/master/infrastructure/docker/mysql/Dockerfile#L4-L7
+https://github.com/ucan-lab/docker-laravel/blob/main/docker-compose.yml#L67-L71
 
 - DB_NAME: `laravel_local`
 - DB_USER: `phper`
