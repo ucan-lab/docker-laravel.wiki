@@ -28,7 +28,7 @@ $ mkcert -install
 $ mkcert -cert-file ./infra/docker/nginx/localhost.pem -key-file ./infra/docker/nginx/localhost-key.pem localhost
 ```
 
-## Edit docker-compose.yml
+## Edit: docker-compose.yml
 
 ```
 services:
@@ -37,7 +37,7 @@ services:
       - 443:443
 ```
 
-## Edit infra/docker/nginx/default.conf
+## Edit: infra/docker/nginx/default.conf
 
 ```
 server {
@@ -53,7 +53,7 @@ server {
 
 Reference: http://nginx.org/en/docs/http/configuring_https_servers.html
 
-## Edit infra/docker/nginx/Dockerfile
+## Edit: infra/docker/nginx/Dockerfile
 
 ```
 COPY ./*.pem /etc/nginx/conf.d/
