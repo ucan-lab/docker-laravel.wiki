@@ -29,6 +29,12 @@ $ mkcert -install
 $ mkcert -cert-file ./infra/docker/nginx/localhost.pem -key-file ./infra/docker/nginx/localhost-key.pem localhost
 ```
 
+Add .gitignore file
+
+```
+$ echo '*.pem' >> ./infra/docker/nginx/.gitignore
+```
+
 ## Edit: docker-compose.yml
 
 ```
