@@ -35,7 +35,10 @@ $ mkcert -cert-file ./infra/docker/nginx/localhost.pem -key-file ./infra/docker/
 services:
   web:
     ports:
-      - 443:443
+      - target: 443
+        published: 443
+        protocol: tcp
+        mode: host
 ```
 
 ## Edit: infra/docker/nginx/default.conf
@@ -43,7 +46,9 @@ services:
 ```
 server {
     # listen 80;
+    # listen [::]:80;
     listen 443 ssl;
+    listen [::]:443 ssl;
     server_name localhost;
     ssl_certificate /etc/nginx/conf.d/localhost.pem;
     ssl_certificate_key /etc/nginx/conf.d/localhost-key.pem;
@@ -57,7 +62,7 @@ Reference: http://nginx.org/en/docs/http/configuring_https_servers.html
 ## Edit: infra/docker/nginx/Dockerfile
 
 ```
-COPY ./*.pem /etc/nginx/conf.d/
+COPY ./infra/docker/nginx/*.pem /etc/nginx/conf.d/
 ```
 
 ## Build docker image
