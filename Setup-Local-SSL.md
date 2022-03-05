@@ -71,21 +71,11 @@ Reference: http://nginx.org/en/docs/http/configuring_https_servers.html
 COPY ./infra/docker/nginx/*.pem /etc/nginx/conf.d/
 ```
 
-## Build docker image
-
-```
-$ docker compose build web
-```
-
-## Destroy container
+## Build & Up
 
 ```
 $ docker compose down
-```
-
-## Create container
-
-```
+$ docker compose build web
 $ docker compose up -d
 ```
 
