@@ -13,7 +13,7 @@ services:
     image: mailhog/mailhog
     ports:
       - target: 8025
-        published: 8025
+        published: ${MAILHOG_PUBLISHED_PORT:-8025}
         protocol: tcp
         mode: host
 ```
