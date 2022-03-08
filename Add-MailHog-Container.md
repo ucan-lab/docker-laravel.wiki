@@ -2,6 +2,14 @@
 
 ```yml
 services:
+  app:
+    environment:
+      - APP_DEBUG=${APP_DEBUG:-true}
+      - MAIL_HOST=${MAIL_HOST:-mailhog}
+      - MAIL_PORT=${MAIL_PORT:-1025}
+      - MAIL_FROM_ADDRESS=${MAIL_FROM_ADDRESS:-info@example.com}
+
+services:
   mailhog:
     image: mailhog/mailhog
     ports:
@@ -11,21 +19,17 @@ services:
         mode: host
 ```
 
-## Laravel's .env
-
-`backend/.env`
+## Build & Up
 
 ```
-MAIL_HOST=mailhog
-MAIL_PORT=1025
-
-MAIL_FROM_ADDRESS=info@example.com
+$ docker compose down
+$ docker compose up -d
 ```
 
 ## Send Test Mail
 
 ```
-$ make tinker
+$ docker compose exec app php artisan tinker
 Mail::raw('test mail',function($message){$message->to('test@example.com')->subject('test');});
 ```
 
