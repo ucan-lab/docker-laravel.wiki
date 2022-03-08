@@ -9,7 +9,6 @@ services:
       - MAIL_PORT=${MAIL_PORT:-1025}
       - MAIL_FROM_ADDRESS=${MAIL_FROM_ADDRESS:-info@example.com}
 
-services:
   mailhog:
     image: mailhog/mailhog
     ports:
