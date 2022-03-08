@@ -10,7 +10,6 @@ services:
   redis:
     image: redis:6.2-alpine
     volumes:
-      - redis-store:/data
       - type: volume
         source: redis-store
         target: /data
