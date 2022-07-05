@@ -20,3 +20,4 @@ Welcome to the docker-laravel wiki!
   - [Add MinIO Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-MinIO-Container)
 - [Add PHP Coding Standards Fixer](https://github.com/ucan-lab/docker-laravel/wiki/Add-PHP-Coding-Standards-Fixer)
 - [Setup Local SSL](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Local-SSL)
+- [Setup Xdebug](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Xdebug)
