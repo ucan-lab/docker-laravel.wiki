@@ -13,7 +13,6 @@ Welcome to the docker-laravel wiki!
 
 - [Connect with database client](https://github.com/ucan-lab/docker-laravel/wiki/Connect-with-database-client)
 - Add Container
-  - [Add MailHog Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-MailHog-Container)
   - [Add Redis Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Redis-Container)
   - [Add phpMyAdmin Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-phpMyAdmin-Container)
   - [Add PostgreSQL Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-PostgreSQL-Container)
