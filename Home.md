@@ -5,9 +5,10 @@ Welcome to the docker-laravel wiki!
 - [Build for Mac](https://github.com/ucan-lab/docker-laravel/wiki/Build-for-Mac)
 - [Build for Windows](https://github.com/ucan-lab/docker-laravel/wiki/Build-for-Windows)
 
-## Laravel initial settings
+## Initial settings
 
 - [Laravel initial settings](https://github.com/ucan-lab/docker-laravel/wiki/Laravel-initial-settings)
+- [Install recommend packages](https://github.com/ucan-lab/docker-laravel/wiki/Install-recommend-packages)
 
 ## Tips
 
