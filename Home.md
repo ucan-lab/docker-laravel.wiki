@@ -23,3 +23,4 @@ Welcome to the docker-laravel wiki!
 - [Setup Local SSL](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Local-SSL)
 - [Setup Xdebug](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Xdebug)
 - [Setup Node](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Node)
+  - [Setup Tailwind CSS](https://github.com/ucan-lab/docker-laravel/wiki/Setup-Tailwind-CSS)
