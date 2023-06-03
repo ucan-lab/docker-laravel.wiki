@@ -13,6 +13,8 @@ $ npm install -D tailwindcss postcss autoprefixer
 $ npx tailwindcss init -p
 ```
 
+## Edit tailwind config file
+
 `tailwind.config.js`
 
 ```js
@@ -30,6 +32,8 @@ export default {
 }
 ```
 
+## Edit app.css
+
 `resources/css/app.css`
 
 ```css
@@ -38,11 +42,15 @@ export default {
 @tailwind utilities;
 ```
 
+## Edit routing file
+
 `routes/web.php`
 
 ```
 Route::view('example', 'example');
 ```
+
+## Add blade file
 
 `resources/views/example.blade.php`
 
@@ -61,6 +69,8 @@ Route::view('example', 'example');
 </body>
 </html>
 ```
+
+## Run
 
 ```
 $ npm run dev
