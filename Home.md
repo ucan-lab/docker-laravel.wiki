@@ -13,6 +13,7 @@ Welcome to the docker-laravel wiki!
 ## Tips
 
 - [Connect with database client](https://github.com/ucan-lab/docker-laravel/wiki/Connect-with-database-client)
+- [How To Mailpit](https://github.com/ucan-lab/docker-laravel/wiki/How-To-Mailpit)
 - Add Container
   - [Add db testing Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-db-testing-Container)
   - [Add Redis Container](https://github.com/ucan-lab/docker-laravel/wiki/Add-Redis-Container)
