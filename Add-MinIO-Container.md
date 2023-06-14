@@ -2,7 +2,7 @@
 
 - https://min.io
 
-## docker-compose.yml
+## compose.yml
 
 https://hub.docker.com/r/minio/minio
 
