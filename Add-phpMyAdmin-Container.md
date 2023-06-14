@@ -1,4 +1,4 @@
-## Edit docker-compose.yml
+## compose.yml
 
 ```
 volumes:
@@ -8,7 +8,7 @@ volumes:
 services:
   # Append
   pma:
-    image: phpmyadmin/phpmyadmin:5.0.2
+    image: phpmyadmin/phpmyadmin
     environment:
       - PMA_HOST=db
       - PMA_USER=root
@@ -22,7 +22,7 @@ services:
 ## Build
 
 ```
-$ docker-compose up -d
+$ docker compose up -d
 ```
 
 ## phpMyAdmin
