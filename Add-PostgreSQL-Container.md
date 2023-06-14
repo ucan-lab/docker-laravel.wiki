@@ -33,7 +33,7 @@ volumes:
 
 services:
   db:
-    image: postgres:13
+    image: postgres:15
     ports:
       - target: 5432
         published: ${DB_PORT:-5432}
