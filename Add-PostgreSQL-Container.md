@@ -23,7 +23,7 @@ $ docker compose down -v
 $ docker compose up -d
 ```
 
-## docker-compose.yml
+## compose.yml
 
 - https://hub.docker.com/_/postgres
 
