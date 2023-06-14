@@ -2,7 +2,9 @@
 
 https://www.meilisearch.com
 
-`compose.yml`
+## compose.yml
+
+https://hub.docker.com/r/getmeili/meilisearch
 
 ```
 volumes:
@@ -18,7 +20,7 @@ services:
 
   # ...
   meilisearch:
-    image: getmeili/meilisearch:v0.29
+    image: getmeili/meilisearch
     ports:
       - target: 7700
         published: ${MEILISEARCH_PUBLISHED_PORT:-7700}
