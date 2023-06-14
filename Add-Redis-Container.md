@@ -1,4 +1,4 @@
-## docker-compose.yml
+## compose.yml
 
 https://hub.docker.com/_/redis
 
@@ -50,7 +50,7 @@ Redis::get('name');
 ## Redis cli
 
 ```
-$ docker-compose exec redis redis-cli
+$ docker compose exec redis redis-cli
 
 > flushall
 OK
