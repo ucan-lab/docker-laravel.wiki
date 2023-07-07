@@ -35,7 +35,7 @@ Add .gitignore file
 $ echo '*.pem' >> ./infra/docker/nginx/.gitignore
 ```
 
-## Edit: docker-compose.yml
+## Edit: compose.yml
 
 ```
 services:
