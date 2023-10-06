@@ -27,6 +27,6 @@ $ make mysql
 or
 
 ```
-$ docker-compose exec db bash
+$ docker compose exec db bash
 $ mysql -u $MYSQL_USER -p$MYSQL_PASSWORD $MYSQL_DATABASE
 ```
