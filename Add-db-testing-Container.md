@@ -1,4 +1,4 @@
-### docker-compose.yml
+### compose.yml
 
 Remove environment from app service.
 
@@ -6,12 +6,6 @@ Remove environment from app service.
 services:
   app:
 #    environment:
-#      - APP_DEBUG=${APP_DEBUG:-true}
-#      - APP_KEY=${APP_KEY:-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX}
-#      - APP_ENV=${APP_ENV:-local}
-#      - APP_URL=${APP_URL:-http://localhost}
-#      - LOG_CHANNEL=${LOG_CHANNEL:-stderr}
-#      - LOG_STDERR_FORMATTER=${LOG_STDERR_FORMATTER:-Monolog\Formatter\JsonFormatter}
 #      - DB_CONNECTION=${DB_CONNECTION:-mysql}
 #      - DB_HOST=${DB_HOST:-db}
 #      - DB_PORT=${DB_PORT:-3306}
