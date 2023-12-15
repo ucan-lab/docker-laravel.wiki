@@ -1,11 +1,13 @@
 ### compose.yml
 
 Remove environment from app service.
+If you do not comment out the server environment variables set here in compose.yml, the .env.testing file will be overwritten with read priority.
 
 ```
 services:
   app:
 #    environment:
+#      # Please remove this environment variable, after created the Laravel project. Please write in .env
 #      - DB_CONNECTION=${DB_CONNECTION:-mysql}
 #      - DB_HOST=${DB_HOST:-db}
 #      - DB_PORT=${DB_PORT:-3306}
