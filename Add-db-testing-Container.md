@@ -1,7 +1,7 @@
 ### compose.yml
 
-Remove environment from app service.
-If you do not comment out the server environment variables set here in compose.yml, the .env.testing file will be overwritten with read priority.
+Remove environment from `app` service.
+If you do not comment out the server environment variables set here in `compose.yml`, the `.env.testing` file will be overwritten with read priority.
 
 ```
 services:
@@ -16,7 +16,7 @@ services:
 #      - DB_PASSWORD=${DB_PASSWORD:-secret}
 ```
 
-Add db-testing service.
+Add `db-testing` service.
 
 ```
 services:
