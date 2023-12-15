@@ -31,6 +31,8 @@ services:
       - MYSQL_ROOT_PASSWORD=${DB_PASSWORD:-secret}
 ```
 
+Since compose.yml has been changed, recreate the container.
+
 ```
 $ docker compose down
 $ docker compose up -d
